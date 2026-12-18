@@ -1,26 +1,66 @@
-// 1 გამოაცხადეთ ორი ცვლადი , მიანიჭეთ მნიშვნელობები 87 და 65, დაბეჭდეთ ორი რიცხვის ჯამი
-const a = 87;
-const b = 65;
-console.log(a + b);
-// 2 გამოაცხადეთ ობიექტი student, ფროფერთებით: firstName, lastName, age, email, marks[8,6,4,12], დაბეჭდეთ student ის სახელი
-const student = {
-    firstName: "John",
-    lastName: "Doe",
-    age: 20,
-    email: "john.doe@gmail.com",
-    marks: [8, 6, 4, 12]
-};
-console.log(student.firstName)
-// 3 დაბეჭდეთ student ის მესამე ქულა (4)
-console.log (student.marks[2])
-// 4 გამოაცხადეთ ცვლადი a, b და c. სადაც a = 23, b=a-ნახევარი, c= a-ს და b-ს ჯამი. დაბეჭდეთ c.
-const x = 23;
-const y = x / 2;
-const z = x + y;
-console.log(z);
-// 5 გამოაცხადეთ მასივი phones ელემენტებით : Iphone, Samsung, Pixel, Huawei, Xiaomi და დაბეჭდეთ.
-const phones = ["Iphone","Samsung","Pixel","Huawei","xiaomi"];
-console.log(phones);
-// 6 დაბეჭდეთ phones მასივის პირველი და ბოლო ელემენტი ( ცალ-ცალკე console.log ეგში)
-console.log(phones[0]);
-console.log(phones[4]);
+// 1. დაწერეთ ფუნქცია რომელსაც გადასცემ ორ რიცხვს (m,n) და დააბრუნებს რომელიც მეტია იმ რიცხვს , თუ რიცხვები ტოლია დააბრუნებს 0 -ს
+// function number(m, n) {
+//     if (m > n) {
+//         return m;
+//     } else if (n > m) {
+//         return n;
+//     } else {
+//         return 0;
+//     }
+// }
+// const result = number(7,4);
+// console.log(result);
+
+
+// 2. დაწერეთ ფუნქცია რომელსაც გადასცემთ ორ ცვლადს(რიცხვს), დააბრუნეთ რიცხვების ჯამი
+// function sum(a, b) {
+//     return a + b;
+// }
+// const result1 = sum(7, 14);
+// console.log(result1);
+
+
+// 3. დაწერეთ ფუნქცია რომელიც დააბეჭდავს თქვენ სახელს და გვარს ( ფუნქციას არ აქვს პარამეტრი)
+// function name() {  
+//       console.log("Sandro TsikvadZe")
+// }
+// name();
+
+
+// 4. დაწერეთ ფუნქცია ორი პარამეტრით : firstname და lastname დააბრუნეთ სრული სახელი და დაბეჭდეთ ( ფუნქცია აბრუნებს სრულ სახელს და ფუნქციის გარეთ ბეჭდავთ)
+// function name1(firstname, lastname) {
+//     return firstname + " " + lastname;
+// }
+// const result2 = name1("Sandro","Tsikvadze");
+// console.log(result2);
+
+
+// 5. Დაწერეთ ფუნქცია რომელსაც გადასცემთ ერთ რიცხვს (n) და ფუნქციამ უნდა დააბრუნოს 1 დან ამ რიცხვამდე  (n-მდე) რიცხვების ნამრავლი ( ანუ თუ რიცხვი არის 3 ფუნქციამ უნდა დააბრუნოს 1*2*3 -ის მნიშვნელობა, დაგჭირდებათ ახალი ცვლადის გამოცხადება ფუნქციის შიგნით რომელსაც მიანიჭებთ ნამრავლის მნიშვნელობას. Პ.ს. გამოიყენეთ თქვენთვის სასურველი ციკლი)
+// function multiply(n) {
+//     let num = 1;
+//     for (let index = 1; index < n ; index++) {
+//         num = num * index;
+//     }
+//     return num;
+// }
+// let result3 = multiply(17);
+// console.log(result3);
+
+
+// 6. დაბეჭდეთ  სტუდენტის სრული სახელი და ასაკი (სახელი+გვარი+ასაკი  გამოიყენეთ student ობიექტის მეთოდი)
+// let student = {
+//     firstName: "sandro",
+//     lastName: "Tsikvadze",
+//     age: 23,
+//     scores: [4, 7, 5, 3, 2]
+// FullName: function() {
+//     return this.firstName + " " + this.lastName + " " + this.age
+// }
+// }
+// console.log(student.FullName());
+// არ ვიცი რა უნდა, წესით სწორად დავწერე
+   
+
+
+// 7. Დაწერეთ ფუნქცია რომელსაც გადასცემთ სტუდენტის ქულებს ( scores) და ფუნქცია დააბრუნებს  ქულების ჯამს
+// 8. დაბეჭდეთ სტუდენტის სახელი და ასაკი ცალცალკე(ფუნქციისა და მეთოდის გარეშე)
